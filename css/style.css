@@ -1,0 +1,273 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+     font-family: "Nunito", sans-serif;
+}
+body{
+    background-color: black;
+}
+ul{
+    list-style: none;
+
+}
+.font-caveat{
+    font-family: "Caveat", cursive;
+}
+a{
+    text-decoration: none;
+    color: white;
+
+}
+.text-6xl{
+    font-size: 120px;
+}
+.text-2xl{
+    font-size: 50px;
+}
+.d-block{
+    display: block;
+}
+.text-pink{
+    color: rgb(233, 32, 99);
+}
+.text-white{
+    color: white;
+}
+.text-gray{
+    color: rgb(127, 127, 127);
+}
+.btn-main{
+    border-radius: 20px;
+    padding: 8px 12px;
+    margin: 6px 0;
+    color: white;
+    border: none;
+    background-color: rgb(233, 32, 99);
+}
+img{
+    height: 100%;
+    width: 100%;
+}
+.container{
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* start main section */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0; 
+}
+.mainSection{
+    color: white;
+    height: 100vh;
+    width: 100%;
+    background-image: url(../images/background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+
+}
+.mainSection ul{
+    display: flex;
+    gap: 15px;
+}
+.mainSection ul li{
+    transition: all 0.5s ease-in;
+    border-bottom: 1px solid transparent;
+    padding-bottom: 4px;
+}
+.mainSection ul li:hover{
+    cursor: pointer;
+    border-bottom-color:white ;
+}
+ 
+ 
+.home {
+    text-align: center;
+    height: 89%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* end main section */
+
+
+/* start cards section */
+.cards-section .container .box{
+    width: 50%;
+    text-align: center;
+}
+.cards-section .container .box:first-child{ 
+    padding-top: 20px;
+    padding-bottom: 0;
+    line-height: 1.4;
+    background-color: rgb(255, 225, 225);
+    display: flex; 
+}
+.cards-section .container .box:first-child h2{
+    position: relative;
+    z-index: 1;
+}
+.cards-section .container .box:first-child h2::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 40%;
+    width: 140px;
+    height: 3px;
+    background-color: rgb(233, 32, 99);
+    z-index: -1;
+
+}
+.cards-section .container .box:first-child h2::selection{
+    background-color: rgb(44, 44, 255);  
+    color: white; 
+    cursor: pointer;
+     
+}
+ 
+.cards-section .container .box:first-child p{
+    margin: 5px 0;
+    padding: 0 20px;
+} 
+.cards-section .container .box:first-child button{
+    margin-bottom:16px ;
+    transition: all 0.4s ease-in;
+}
+.cards-section .container .box:first-child button:hover{
+    cursor: pointer;
+    background-color:black;
+}
+.cards-section .container .box:last-child{
+    padding: 30px;
+    line-height: 1.4;
+}
+.cards-section .container .box:last-child p{
+    margin: 8px 0;
+}
+.cards-section .container .box:last-child i{
+    margin: 8px 5px;
+    transition: all 0.4s ease-in;
+}
+.cards-section .container .box:last-child i:hover{
+    color:rgb(233, 32, 99) ;
+    cursor: pointer;
+}
+.cards-section .container .box img{
+    width: 200px;
+    height: 100%;
+    object-fit: cover;
+}
+.cards-section .container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+/* end cards section */
+
+
+/* start products */
+.products{
+    color: white;
+    margin: 20px 0;
+}
+.products .content{
+    margin: 20px 40px;
+    display: flex; 
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+}
+.products .box {
+    text-align: center;
+    width: calc(90%/3);
+}
+.products .box figure{
+    height: 200px;  
+    position: relative;
+    cursor: pointer;
+    transition:all 0.5s ease-in-out;
+}
+.products figure .wrapper-text{
+    visibility: hidden;
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+.products figure .wrapper-text .data{
+    opacity: 0;
+    transform: translateY(120px);
+       transition:all 0.5s ease-in;
+}
+.products .box figure:hover .wrapper-text{
+    visibility: visible;
+    .data{
+        opacity: 1;
+        transform: translateY(30px);
+    }
+} 
+.products .box p{ 
+    margin: 12px auto;
+    display: flex;
+    width: 80%; 
+    justify-content: space-between;
+}
+.products .box button{
+    transition: all 0.4s ease-in;
+}
+.products .box button:hover{
+    background-color: white;
+    color: rgb(233, 32, 99);
+    cursor: pointer;
+}
+/* end products */
+
+
+/* start services */
+.services{
+    height: 40vh;
+    width: 100%;
+    background-image: url(../images/lizzie-BqYoSL76lGo-unsplash\ 2.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;  
+    background-attachment: fixed;
+}
+/* end services */
+
+
+/* start contact us */
+
+footer .container{
+    padding: 40px 0;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+footer .container h3{
+    margin-bottom: 12px;
+}
+footer .container li{
+    margin: 5px 0;
+}
+footer .Icons-social{
+    text-align: center;
+}
+footer i{ 
+    color: rgb(92, 92, 92);
+    font-size: 25px;
+    padding: 6px;
+    margin: 20px 0;
+    transition: all 0.4s ease-in;
+}
+footer i:hover{
+    color: rgb(233, 32, 99);
+    cursor: pointer;
+}
+/* end contact us */
